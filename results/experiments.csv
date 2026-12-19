@@ -1,0 +1,11 @@
+tag,fps30,normalize,parts,smooth,full_body_filter,seed,best_val_acc,test_video_acc,test_window_acc,test_videos
+baseline,False,False,full,0,False,42,0.7785714285714286,0.375,0.437,8
+normalize,False,True,full,0,False,42,0.6,0.25,0.402,8
+fps30,True,False,full,0,False,42,0.7428571428571429,0.25,0.402,8
+lower,False,False,lower,0,False,42,0.9214285714285714,0.625,0.5,8
+upper,False,False,upper,0,False,42,0.5357142857142857,0.25,0.333,8
+lower_s0,False,False,lower,0,False,0,0.9142857142857143,0.25,0.437,8
+lower_s1,False,False,lower,0,False,1,0.9142857142857143,0.5,0.448,8
+baseline_s0,False,False,full,0,False,0,0.8071428571428572,0.625,0.529,8
+baseline_s1,False,False,full,0,False,1,0.7571428571428571,0.25,0.414,8
+final,False,False,lower,0,False,42,0.9214285714285714,0.625,0.5,8

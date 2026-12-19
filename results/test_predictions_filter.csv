@@ -1,0 +1,7 @@
+file,angle,true,pred,correct,confidence,windows,p_nanigasuki,p_take_the_l,p_usagi
+take_the_l_P1_front_01.npz,front,take_the_l,nanigasuki,False,0.7,10,0.7,0.265,0.036
+take_the_l_P1_front_02.npz,front,take_the_l,nanigasuki,False,0.552,5,0.552,0.406,0.042
+take_the_l_P1_front_03.npz,front,take_the_l,nanigasuki,False,0.644,12,0.644,0.32,0.036
+usagi_P1_front_01a.npz,front,usagi,take_the_l,False,0.773,6,0.124,0.773,0.102
+usagi_P1_front_01b.npz,front,usagi,take_the_l,False,0.769,19,0.047,0.769,0.184
+usagi_P1_front_01c.npz,front,usagi,take_the_l,False,0.718,14,0.157,0.718,0.124

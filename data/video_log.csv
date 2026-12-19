@@ -1,0 +1,9 @@
+new_name,original_file,label,person,angle,session,place,recorded,start_s,end_s,note
+take_the_l_P1_front_01.mp4,20261219_235110.mp4,take_the_l,P1,front,S1_test,home room A,2026-12-19 23:51,0,end,end: walks toward camera (body cut); re-encoded upright (rotation flag was ignored by OpenCV on Windows: upright 0.0 -> fixed)
+take_the_l_P1_front_02.mp4,20261219_235224.mp4,take_the_l,P1,front,S1_test,home room A,2026-12-19 23:52,0,end,start: enters frame from the right; re-encoded upright (rotation flag was ignored by OpenCV on Windows: upright 0.0 -> fixed)
+take_the_l_P1_front_03.mp4,20261219_235242.mp4,take_the_l,P1,front,S1_test,home room A,2026-12-19 23:52,0,end,end: walks toward camera (body cut); re-encoded upright (rotation flag was ignored by OpenCV on Windows: upright 0.0 -> fixed)
+nanigasuki_P1_front_01.mp4,20261219_235314.mp4,nanigasuki,P1,front,S1_test,home room A,2026-12-19 23:53,0,end,
+nanigasuki_P1_front_02.mp4,20261219_235402.mp4,nanigasuki,P1,front,S1_test,home room A,2026-12-19 23:54,0,end,
+usagi_P1_front_01a.mp4,20261219_235448.mp4,usagi,P1,front,S1_test,home room A,2026-12-19 23:54,0,5.8,one recording split at camera close-ups; 01a/01b/01c must stay in the same split
+usagi_P1_front_01b.mp4,20261219_235448.mp4,usagi,P1,front,S1_test,home room A,2026-12-19 23:54,8.5,22.8,removed 5.8-8.5s (body out of frame)
+usagi_P1_front_01c.mp4,20261219_235448.mp4,usagi,P1,front,S1_test,home room A,2026-12-19 23:54,26.5,end,removed 22.8-26.5s (body out of frame)

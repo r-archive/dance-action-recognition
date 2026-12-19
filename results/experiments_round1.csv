@@ -1,0 +1,4 @@
+tag,normalize,parts,smooth,full_body_filter,seed,best_val_acc,test_video_acc,test_window_acc,test_videos
+baseline,False,full,0,False,42,0.7785714285714286,0.25,0.274,8
+filter_ankle,False,full,0,True,42,0.9074074074074074,0.0,0.253,6
+normalize,True,full,0,False,42,0.6,0.25,0.402,8

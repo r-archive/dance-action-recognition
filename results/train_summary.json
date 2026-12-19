@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "best_val_acc": 0.9214285714285714,
+  "best_epoch": 4,
+  "train_windows": 460,
+  "val_windows": 140
+}

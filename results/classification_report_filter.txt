@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+  Nanigasuki       0.00      0.00      0.00       0.0
+  Take the L       0.00      0.00      0.00       3.0
+       Usagi       0.00      0.00      0.00       3.0
+
+    accuracy                           0.00       6.0
+   macro avg       0.00      0.00      0.00       6.0
+weighted avg       0.00      0.00      0.00       6.0
