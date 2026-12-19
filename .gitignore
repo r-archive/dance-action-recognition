@@ -1,0 +1,15 @@
+# videos never go to GitHub (personal data / copyright)
+data/raw_videos/
+data/test_videos/
+data/output/
+demo/
+*.mp4
+*.mov
+
+# rebuilt by the scripts
+data/processed/
+data/dataset/
+
+__pycache__/
+.vscode/
+.ipynb_checkpoints/
